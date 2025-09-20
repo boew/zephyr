@@ -314,7 +314,7 @@ change is related to safety.
    them ready for the next certification if necessary.
 
 .. important::
-   Safety should not block the project and minimize the room to grow in any way.
+   Safety should not block the project, nor reduce the room to grow in any way.
 
 .. important::
    **TODO:** Find and define ways, guidelines and processes which minimally impact the daily work
